@@ -6,6 +6,6 @@
 
 Small Python entry for The One Reply That Ends Any Group-Chat Argument on make.fun. It writes one original one-line reply to end a heated group chat to `/output/entry.txt`.
 
-Run `python3 -P -s main.py` with Python 3.13, standard library only.
+Execute `python3 -P -s main.py` under Python 3.13; it uses only the standard library.
 
 Made for [make.fun](https://make.fun/?ref=dag7cr1j&utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26).
